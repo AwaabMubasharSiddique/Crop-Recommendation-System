@@ -1,0 +1,60 @@
+# --------------------
+# Python
+# --------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+
+# --------------------
+# Jupyter Notebook
+# --------------------
+.ipynb_checkpoints/
+
+# --------------------
+# Environment files
+# --------------------
+.env
+.env.*
+*.env
+
+# --------------------
+# Virtual Environments
+# --------------------
+venv/
+env/
+ENV/
+.venv/
+.anaconda/
+conda-meta/
+
+# --------------------
+# Anaconda
+# --------------------
+.anaconda_backup/
+*.conda
+*.tar.bz2
+
+# --------------------
+# VS Code
+# --------------------
+.vscode/
+
+# --------------------
+# OS files
+# --------------------
+.DS_Store
+Thumbs.db
+
+# --------------------
+# Logs
+# --------------------
+*.log
+
+# --------------------
+# Build / cache
+# --------------------
+build/
+dist/
+*.egg-info/
